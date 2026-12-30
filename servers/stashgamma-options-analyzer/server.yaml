@@ -1,0 +1,17 @@
+name: stashgamma-options-analyzer
+type: remote
+meta:
+  category: finance
+  tags:
+    - finance
+    - options
+    - qqq
+    - analytics
+    - remote
+about:
+  title: StashGamma Options Analyzer
+  description: Analyze a QQQ options trade (payoff, breakevens, implied versus 20-year empirical odds). Free, no API key, per-IP quota.
+  icon: https://www.google.com/s2/favicons?domain=stashgamma.com&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://www.stashgamma.com/api/options-analyzer/mcp
